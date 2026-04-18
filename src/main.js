@@ -10,7 +10,7 @@ const plants = [
     soil: 'Chunky aroid mix',
     petSafe: false,
     growth: 'Large vine / climber',
-    accent: 'from-emerald-600/90 to-teal-800/95',
+    accent: 'from-red-600/90 to-rose-900/95',
   },
   {
     name: 'Sansevieria trifasciata',
@@ -21,7 +21,7 @@ const plants = [
     soil: 'Well-draining cactus mix',
     petSafe: false,
     growth: 'Upright rosettes to 3–4 ft',
-    accent: 'from-lime-700/85 to-green-900/95',
+    accent: 'from-red-700/85 to-red-950/95',
   },
   {
     name: 'Epipremnum aureum',
@@ -32,7 +32,7 @@ const plants = [
     soil: 'Standard potting + perlite',
     petSafe: false,
     growth: 'Trailing / mounding',
-    accent: 'from-amber-600/85 to-emerald-900/95',
+    accent: 'from-orange-600/85 to-red-950/95',
   },
   {
     name: 'Chlorophytum comosum',
@@ -43,7 +43,7 @@ const plants = [
     soil: 'All-purpose potting',
     petSafe: true,
     growth: 'Arching clumps with pups',
-    accent: 'from-green-500/80 to-emerald-950/95',
+    accent: 'from-rose-500/80 to-red-950/95',
   },
   {
     name: 'Ficus lyrata',
@@ -54,7 +54,7 @@ const plants = [
     soil: 'Well-draining indoor mix',
     petSafe: false,
     growth: 'Tree-like to 6–10 ft indoors',
-    accent: 'from-olive-600/80 to-stone-900/95',
+    accent: 'from-red-800/80 to-stone-900/95',
   },
   {
     name: 'Maranta leuconeura',
@@ -65,7 +65,7 @@ const plants = [
     soil: 'Peaty, airy mix',
     petSafe: true,
     growth: 'Low, spreading clumps',
-    accent: 'from-rose-700/75 to-emerald-950/95',
+    accent: 'from-rose-700/75 to-red-950/95',
   },
 ]
 
@@ -80,11 +80,11 @@ function attrRow(label, value) {
 
 function plantCard(p) {
   const pet = p.petSafe
-    ? '<span class="rounded-full bg-emerald-500/25 px-2 py-0.5 text-xs font-medium text-emerald-100">Pet-friendly</span>'
-    : '<span class="rounded-full bg-amber-500/20 px-2 py-0.5 text-xs font-medium text-amber-100">Toxic if ingested</span>'
+    ? '<span class="rounded-full bg-red-500/25 px-2 py-0.5 text-xs font-medium text-red-100">Pet-friendly</span>'
+    : '<span class="rounded-full bg-red-950/50 px-2 py-0.5 text-xs font-medium text-red-200/90">Toxic if ingested</span>'
 
   return `
-    <article class="group flex flex-col overflow-hidden rounded-2xl border border-white/10 bg-white/5 shadow-lg shadow-black/20 backdrop-blur-sm transition hover:border-emerald-400/30 hover:shadow-emerald-900/20">
+    <article class="group flex flex-col overflow-hidden rounded-2xl border border-white/10 bg-white/5 shadow-lg shadow-black/20 backdrop-blur-sm transition hover:border-red-400/35 hover:shadow-red-950/30">
       <div class="relative h-36 bg-linear-to-br ${p.accent} px-5 pb-4 pt-5">
         <div class="absolute inset-0 bg-[radial-gradient(ellipse_at_top_right,rgba(255,255,255,0.12),transparent_55%)]"></div>
         <p class="font-display relative text-lg font-semibold leading-snug text-white">${p.commonName}</p>
@@ -103,23 +103,23 @@ function plantCard(p) {
 }
 
 document.querySelector('#app').innerHTML = `
-  <div class="min-h-screen bg-linear-to-b from-stone-950 via-emerald-950/40 to-stone-950 font-sans text-stone-100">
+  <div class="min-h-screen bg-linear-to-b from-stone-950 via-red-950/45 to-stone-950 font-sans text-stone-100">
     <header class="border-b border-white/10 bg-stone-950/80 backdrop-blur-md">
       <div class="mx-auto flex max-w-6xl items-center justify-between gap-4 px-4 py-4 sm:px-6">
         <a href="#" class="font-display text-lg font-semibold tracking-tight text-white">Leaf &amp; Soil</a>
         <nav class="flex items-center gap-6 text-sm text-stone-300">
-          <a href="#catalog" class="transition hover:text-emerald-300">Catalog</a>
-          <a href="#care" class="transition hover:text-emerald-300">Care tips</a>
+          <a href="#catalog" class="transition hover:text-red-300">Catalog</a>
+          <a href="#care" class="transition hover:text-red-300">Care tips</a>
         </nav>
       </div>
     </header>
 
     <main>
       <section class="relative overflow-hidden border-b border-white/5 px-4 py-16 sm:px-6 sm:py-24">
-        <div class="pointer-events-none absolute -left-32 top-10 h-72 w-72 rounded-full bg-emerald-500/20 blur-3xl"></div>
-        <div class="pointer-events-none absolute -right-20 bottom-0 h-64 w-64 rounded-full bg-teal-600/15 blur-3xl"></div>
+        <div class="pointer-events-none absolute -left-32 top-10 h-72 w-72 rounded-full bg-red-500/20 blur-3xl"></div>
+        <div class="pointer-events-none absolute -right-20 bottom-0 h-64 w-64 rounded-full bg-rose-600/18 blur-3xl"></div>
         <div class="relative mx-auto max-w-3xl text-center">
-          <p class="mb-3 text-xs font-semibold uppercase tracking-[0.2em] text-emerald-400/90">Indoor plants</p>
+          <p class="mb-3 text-xs font-semibold uppercase tracking-[0.2em] text-red-400/90">Indoor plants</p>
           <h1 class="font-display text-4xl font-semibold tracking-tight text-white sm:text-5xl md:text-6xl">
             Find the right plant, with clear care facts
           </h1>
@@ -127,10 +127,10 @@ document.querySelector('#app').innerHTML = `
             Browse popular houseplants with light, water, humidity, soil, growth habit, and pet-safety at a glance—so you can match plants to your space before you buy.
           </p>
           <div class="mt-8 flex flex-wrap items-center justify-center gap-3">
-            <a href="#catalog" class="inline-flex rounded-full bg-emerald-500 px-5 py-2.5 text-sm font-semibold text-emerald-950 shadow-lg shadow-emerald-900/40 transition hover:bg-emerald-400">
+            <a href="#catalog" class="inline-flex rounded-full bg-red-500 px-5 py-2.5 text-sm font-semibold text-red-950 shadow-lg shadow-red-950/40 transition hover:bg-red-400">
               View plant list
             </a>
-            <a href="#care" class="inline-flex rounded-full border border-white/15 bg-white/5 px-5 py-2.5 text-sm font-medium text-stone-200 transition hover:border-emerald-400/40 hover:bg-white/10">
+            <a href="#care" class="inline-flex rounded-full border border-white/15 bg-white/5 px-5 py-2.5 text-sm font-medium text-stone-200 transition hover:border-red-400/45 hover:bg-white/10">
               Quick care primer
             </a>
           </div>
@@ -156,9 +156,9 @@ document.querySelector('#app').innerHTML = `
         <div class="mx-auto max-w-3xl text-center">
           <h2 class="font-display text-2xl font-semibold text-white">How to read the list</h2>
           <ul class="mt-6 space-y-3 text-left text-sm leading-relaxed text-stone-400">
-            <li class="flex gap-3"><span class="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-emerald-500"></span><span><strong class="text-stone-200">Light</strong> — distance from windows and direct sun matters more than “bright room” vibes.</span></li>
-            <li class="flex gap-3"><span class="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-emerald-500"></span><span><strong class="text-stone-200">Water</strong> — schedules are a guide; always check soil moisture for your pot and climate.</span></li>
-            <li class="flex gap-3"><span class="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-emerald-500"></span><span><strong class="text-stone-200">Pet safety</strong> — when in doubt, keep plants out of reach and confirm with your vet.</span></li>
+            <li class="flex gap-3"><span class="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-red-500"></span><span><strong class="text-stone-200">Light</strong> — distance from windows and direct sun matters more than “bright room” vibes.</span></li>
+            <li class="flex gap-3"><span class="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-red-500"></span><span><strong class="text-stone-200">Water</strong> — schedules are a guide; always check soil moisture for your pot and climate.</span></li>
+            <li class="flex gap-3"><span class="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-red-500"></span><span><strong class="text-stone-200">Pet safety</strong> — when in doubt, keep plants out of reach and confirm with your vet.</span></li>
           </ul>
         </div>
       </section>
